@@ -1,0 +1,61 @@
+<html>
+<head>
+<!--
+<style>
+body
+{
+background-color:red;
+color:yellow;
+}
+</style>
+<link href="style.css" rel="stylesheet"/>
+-->
+
+
+</head>
+<body>
+<details name="faq">
+  <summary>Do I get a certificate?</summary>
+  <p>Yes, on completing all graded items.</p>
+</details>
+
+<details name="faq">
+  <summary>Is there a community?</summary>
+  <p>Yes — a Discord for every cohort.</p>
+</details>
+
+<dialog open>
+  <p>Save your progress before leaving?</p>
+  <form method="dialog">
+    <button>Cancel</button>
+    <button>Save</button>
+  </form>
+</dialog>
+
+<div>
+<button onclick="mydialog.show()">Click here</button>
+<dialog id="mydialog">
+  <h2>Delete this submission?</h2>
+  <p>This can't be undone.</p>
+  <form method="dialog">
+    <button value="cancel">Keep it</button>
+    <button	 value="confirm">Delete</button>
+  </form>
+</dialog>
+</div>
+
+<button onclick="deleteDialog.showModal()">
+  Delete Submission
+</button>
+
+<dialog id="deleteDialog">
+  <h2>Delete this submission?</h2>
+  <p>This can't be undone.</p>
+
+  <form method="dialog">
+    <button value="cancel">Keep it</button>
+    <button value="confirm">Delete</button>
+  </form>
+</dialog>
+</body>
+</html>

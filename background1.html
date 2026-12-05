@@ -1,0 +1,46 @@
+<html>
+<head>
+<style>
+#box
+{
+height:300px;
+width:300px;
+//background-color:red;/*color-name*/
+//background-color:#80ffff;/*hex-decimal*/ 
+background-color:rgb(255,255,255);/*rgb(red(0-255),green(0-255),blue(0-255))*/
+margin-bottom:200px;
+box-shadow:1px 2px 0px 50px black inset;/*X-offset Y-offset blur spread color inset*/
+border-radius:50%;
+}
+#box1
+{
+height:300px;
+width:300px;
+//background-color:green;
+background:linear-gradient(135deg,red,green,yellow,pink,blue,aqua,maroon,hotpink,orange,white);
+float:left;
+}
+#box2
+{
+height:300px;
+width:300px;
+background:radial-gradient(red,yellow,green,blue,orange,aqua,hotpink,blue);;
+float:left;
+}
+#box3
+{
+height:300px;
+width:300px;
+background:conic-gradient(red ,aqua,green ,yellow ,blue ,hotpink,orange,maroon,black,white,lavender,red ,aqua,green ,yellow ,blue ,hotpink,orange,maroon,black,white,lavender,red ,aqua,green ,yellow ,blue ,hotpink,orange,maroon,black,white,lavender);
+float:left;
+}
+</style>
+</head>
+<body>
+<div id="box">Hello World</div>
+<div id="box1"></div>
+<div id="box2"></div>
+<div id="box3"></div>
+<div id="box3"></div>
+</body>
+</html>

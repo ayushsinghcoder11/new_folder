@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box
+        {
+            height: 200px;
+            width: 200px;
+            background-color:red;
+            position: absolute;
+            top:25%;
+            left:30%;
+            border-radius: 50%;
+            animation: bounce 1s linear infinite;
+        }
+        @keyframes bounce {
+            0%
+            {
+                top:25%;
+               
+            }
+            50%
+            {
+                top:10%;
+            }
+            100%
+            {
+                top:25%;
+            }
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

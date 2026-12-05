@@ -1,0 +1,48 @@
+<html>
+<head>
+<style>
+#box
+{
+height:200px;
+width:200px;
+background-color:red;
+//margin:50px auto;
+transition:all 2s linear;
+/*transition-property, transition-delay, transition-duration, transition-timming-function;  */
+}
+#box:hover
+{
+  height:300px;
+  width:300px;
+  background-color:yellow;
+  box-shadow:10px 10px 15px black;
+}
+#box3
+{
+height:200px;
+width:200px;
+background-color:aqua;
+}
+#box3:active
+{
+ background-color:blue;
+}
+input
+{
+outline:none;
+}
+
+input:focus
+{
+background-color:yellow;
+box-shadow:5px 5px 5px black;
+border:1px solid green;
+}
+</style>
+</head>
+<body>
+<div id="box"></div>
+<div id="box3"></div>
+<input type="text"/>
+</body>
+</html>
